@@ -46,6 +46,7 @@ JetBrains Mono isn't bundled with the theme, to keep it small. [Install it](http
 - Horizontal rules are dashed.
 - The text cursor is a block instead of a thin line. It blinks like your system's cursor.
 - Corners are slightly tighter.
+- Notes can be up to 100 characters wide, like an editor ruler, instead of Obsidian's usual 700px.
 
 **Additions**
 
@@ -59,6 +60,7 @@ The theme doesn't change your settings or notes, and it adds no plugins. Switch 
 ## Tips
 
 - Turn on **Settings → Editor → Show line number** to get the line-number gutter.
+- To fill the whole window, turn off **Settings → Editor → Readable line length**.
 - Turn on **Settings → Editor → Vim key bindings** so the mode chip follows your real Vim mode.
 
 ## Install
