@@ -9,7 +9,7 @@ Your vault as an open editor buffer. Scratch Buffer is a light and dark Obsidian
 - **Markdown reads like source.** Headings keep their `#` markers. Inline code is coloured like a string, quotes read as `//` comments, and links get a dotted underline.
 - **A git graph runs down the margin**, with whitespace dots behind it, in the same colours as the syntax.
 - **A Vim mode chip sits in the corner of the note you're editing**, like a Vim mode line. With Vim key bindings on, it shows `NORMAL`, `INSERT` or `VISUAL`. Without Vim, it shows `INSERT` while you're typing.
-- **Monospace everything.** The interface and your notes use OpenMono if you have it installed, then [JetBrains Mono](https://www.jetbrains.com/lp/mono/), then your system monospace font. Fonts you set in **Settings → Appearance** still take priority.
+- **Monospace everything.** The interface and your notes use [JetBrains Mono](https://www.jetbrains.com/lp/mono/) if you have it installed, then your system monospace font. Fonts you set in **Settings → Appearance** still take priority.
 - **Block cursor.** The text cursor is a blinking block in the accent colour, like a terminal.
 
 ![Scratch Buffer, light](images/light.png)
@@ -22,14 +22,14 @@ So nothing comes as a surprise, here is everything the theme overrides.
 
 | Where | Font |
 |---|---|
-| Interface: sidebars, tabs, menus, status bar | OpenMono, then JetBrains Mono, then SF Mono, then your system monospace |
+| Interface: sidebars, tabs, menus, status bar | JetBrains Mono, then SF Mono, then your system monospace |
 | Headings and the note title | The same monospace font |
 | Code, inline code and line numbers | The same monospace font |
 | Note text | The same monospace font |
 
 Fonts you choose in **Settings → Appearance** (interface font, text font, monospace font) always take priority over the theme. To let the theme pick, leave those empty.
 
-Fonts aren't bundled with the theme, to keep it small. Install OpenMono, or [JetBrains Mono](https://www.jetbrains.com/lp/mono/), for the intended look; without either you get SF Mono or your system's monospace font.
+JetBrains Mono isn't bundled with the theme, to keep it small. [Install it](https://www.jetbrains.com/lp/mono/) for the intended look; without it you get SF Mono or your system's monospace font. To use a different font, set it in **Settings → Appearance**.
 
 **Colours**
 
